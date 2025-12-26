@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Business description goes here">
+  <title>Business Name</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="/assets/favicon.ico">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Business Name</h1>
+    <p>Short tagline or description</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Brief introduction about the business. Keep it simple and clear.
+      </p>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <ul>
+        <li>Service One</li>
+        <li>Service Two</li>
+        <li>Service Three</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        📍 Address: City, State<br>
+        📞 Phone: <a href="tel:+911234567890">+91 12345 67890</a><br>
+        💬 WhatsApp: <a href="https://wa.me/911234567890">Chat on WhatsApp</a>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> Business Name</p>
+  </footer>
+
+  <!-- Minimal JS -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
